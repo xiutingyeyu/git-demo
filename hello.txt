@@ -7,5 +7,5 @@ hello git!
 hello git!
 hello git!
 hello git!
-hello git!
 111 master test
+111 hot-fix test
